@@ -22,7 +22,6 @@
   },
   "devDependencies": {
     "@capacitor/cli": "^9.2.1",
-    "@rolldown/binding-win32-x64-msvc": "^1.5.1",
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
@@ -30,5 +29,8 @@
     "oxlint": "^1.97.0",
     "typescript": "~7.0.2",
     "vite": "^8.4.3"
+  },
+  "optionalDependencies": {
+    "@rolldown/binding-win32-x64-msvc": "^1.5.1"
   }
 }
